@@ -1,0 +1,488 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>800</width>
+    <height>600</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+    <item>
+     <widget class="QScrollArea" name="scrollArea">
+      <property name="widgetResizable">
+       <bool>true</bool>
+      </property>
+      <widget class="QWidget" name="scrollAreaWidgetContents">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>776</width>
+         <height>525</height>
+        </rect>
+       </property>
+       <layout class="QVBoxLayout" name="verticalLayout_2">
+        <item>
+         <widget class="QFrame" name="frame">
+          <property name="minimumSize">
+           <size>
+            <width>0</width>
+            <height>0</height>
+           </size>
+          </property>
+          <property name="styleSheet">
+           <string notr="true">background-color:rgb(218, 71, 13);
+border: 1px solid black;</string>
+          </property>
+          <property name="frameShape">
+           <enum>QFrame::StyledPanel</enum>
+          </property>
+          <property name="frameShadow">
+           <enum>QFrame::Raised</enum>
+          </property>
+          <widget class="QWidget" name="widget" native="true">
+           <property name="geometry">
+            <rect>
+             <x>20</x>
+             <y>10</y>
+             <width>691</width>
+             <height>101</height>
+            </rect>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">border-radius: 20px;
+border: 2px solid yellow;
+background-color:rgb(244, 158, 20);
+</string>
+           </property>
+           <widget class="QPushButton" name="pushButton">
+            <property name="geometry">
+             <rect>
+              <x>10</x>
+              <y>10</y>
+              <width>101</width>
+              <height>81</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">border-radius: 0px;
+border: 0px;</string>
+            </property>
+            <property name="text">
+             <string/>
+            </property>
+            <property name="icon">
+             <iconset>
+              <normaloff>../../../../../Downloads/—Pngtree—3d sign of merry christmas_5590855.png</normaloff>../../../../../Downloads/—Pngtree—3d sign of merry christmas_5590855.png</iconset>
+            </property>
+            <property name="iconSize">
+             <size>
+              <width>110</width>
+              <height>110</height>
+             </size>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="pb_cart">
+            <property name="geometry">
+             <rect>
+              <x>150</x>
+              <y>30</y>
+              <width>121</width>
+              <height>41</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;</string>
+            </property>
+            <property name="text">
+             <string>Cart</string>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="pb_video">
+            <property name="geometry">
+             <rect>
+              <x>290</x>
+              <y>30</y>
+              <width>121</width>
+              <height>41</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;</string>
+            </property>
+            <property name="text">
+             <string>Video</string>
+            </property>
+           </widget>
+           <widget class="QPushButton" name="pb_logout">
+            <property name="geometry">
+             <rect>
+              <x>430</x>
+              <y>30</y>
+              <width>121</width>
+              <height>41</height>
+             </rect>
+            </property>
+            <property name="styleSheet">
+             <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;</string>
+            </property>
+            <property name="text">
+             <string>Logout</string>
+            </property>
+           </widget>
+          </widget>
+          <widget class="QScrollArea" name="scrollArea_2">
+           <property name="geometry">
+            <rect>
+             <x>10</x>
+             <y>120</y>
+             <width>741</width>
+             <height>371</height>
+            </rect>
+           </property>
+           <property name="styleSheet">
+            <string notr="true">border:0px;
+border-radius: 10px;</string>
+           </property>
+           <property name="widgetResizable">
+            <bool>true</bool>
+           </property>
+           <widget class="QWidget" name="scrollAreaWidgetContents_2">
+            <property name="geometry">
+             <rect>
+              <x>0</x>
+              <y>0</y>
+              <width>720</width>
+              <height>922</height>
+             </rect>
+            </property>
+            <layout class="QHBoxLayout" name="horizontalLayout">
+             <item>
+              <widget class="QFrame" name="frame_2">
+               <property name="minimumSize">
+                <size>
+                 <width>0</width>
+                 <height>900</height>
+                </size>
+               </property>
+               <property name="styleSheet">
+                <string notr="true">border: 0px;</string>
+               </property>
+               <property name="frameShape">
+                <enum>QFrame::StyledPanel</enum>
+               </property>
+               <property name="frameShadow">
+                <enum>QFrame::Raised</enum>
+               </property>
+               <widget class="QLabel" name="label_10">
+                <property name="geometry">
+                 <rect>
+                  <x>260</x>
+                  <y>200</y>
+                  <width>81</width>
+                  <height>31</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">border: 0px;</string>
+                </property>
+                <property name="text">
+                 <string>67.590₫</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="label_item2">
+                <property name="geometry">
+                 <rect>
+                  <x>250</x>
+                  <y>10</y>
+                  <width>121</width>
+                  <height>111</height>
+                 </rect>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="icon">
+                 <iconset>
+                  <normaloff>../../../../../Downloads/bup-be-giau-mat-rudolph.jpg</normaloff>../../../../../Downloads/bup-be-giau-mat-rudolph.jpg</iconset>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>110</width>
+                  <height>110</height>
+                 </size>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="pb_addin_4">
+                <property name="geometry">
+                 <rect>
+                  <x>360</x>
+                  <y>170</y>
+                  <width>93</width>
+                  <height>28</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;
+border-radius: 14px;</string>
+                </property>
+                <property name="text">
+                 <string>Add in Cart</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="pb_buy2">
+                <property name="geometry">
+                 <rect>
+                  <x>360</x>
+                  <y>130</y>
+                  <width>93</width>
+                  <height>28</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;
+border-radius: 14px;</string>
+                </property>
+                <property name="text">
+                 <string>Buy</string>
+                </property>
+               </widget>
+               <widget class="QLabel" name="lb_name2">
+                <property name="geometry">
+                 <rect>
+                  <x>260</x>
+                  <y>130</y>
+                  <width>81</width>
+                  <height>51</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">border: 0px;</string>
+                </property>
+                <property name="text">
+                 <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Búp bê giáng &lt;/p&gt;&lt;p&gt;sinh đáng yêu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="pb_buy1">
+                <property name="geometry">
+                 <rect>
+                  <x>130</x>
+                  <y>130</y>
+                  <width>93</width>
+                  <height>28</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;
+border-radius: 14px;</string>
+                </property>
+                <property name="text">
+                 <string>Buy</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="label_item1">
+                <property name="geometry">
+                 <rect>
+                  <x>20</x>
+                  <y>10</y>
+                  <width>121</width>
+                  <height>111</height>
+                 </rect>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="icon">
+                 <iconset>
+                  <normaloff>../../../../../Downloads/trang-tri-noel-cong-ty-17_ddb913f03be241709de06ed134f67ce5_grande.jpg</normaloff>../../../../../Downloads/trang-tri-noel-cong-ty-17_ddb913f03be241709de06ed134f67ce5_grande.jpg</iconset>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>110</width>
+                  <height>110</height>
+                 </size>
+                </property>
+               </widget>
+               <widget class="QLabel" name="lb_name1">
+                <property name="geometry">
+                 <rect>
+                  <x>20</x>
+                  <y>130</y>
+                  <width>91</width>
+                  <height>41</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">border: 0px;</string>
+                </property>
+                <property name="text">
+                 <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Vòng hoa giáng &lt;/p&gt;&lt;p&gt;sinh&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="pb_addin_3">
+                <property name="geometry">
+                 <rect>
+                  <x>130</x>
+                  <y>170</y>
+                  <width>93</width>
+                  <height>28</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;
+border-radius: 14px;</string>
+                </property>
+                <property name="text">
+                 <string>Add in Cart</string>
+                </property>
+               </widget>
+               <widget class="QLabel" name="label_9">
+                <property name="geometry">
+                 <rect>
+                  <x>20</x>
+                  <y>200</y>
+                  <width>81</width>
+                  <height>31</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">border: 0px;</string>
+                </property>
+                <property name="text">
+                 <string>65.230₫</string>
+                </property>
+               </widget>
+               <widget class="QLabel" name="label_11">
+                <property name="geometry">
+                 <rect>
+                  <x>490</x>
+                  <y>200</y>
+                  <width>81</width>
+                  <height>31</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">border: 0px;</string>
+                </property>
+                <property name="text">
+                 <string>190.500₫</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="label_item3">
+                <property name="geometry">
+                 <rect>
+                  <x>480</x>
+                  <y>10</y>
+                  <width>121</width>
+                  <height>111</height>
+                 </rect>
+                </property>
+                <property name="text">
+                 <string/>
+                </property>
+                <property name="icon">
+                 <iconset>
+                  <normaloff>../../../../../Downloads/5-mon-qua-do-choi-noel-y-nghia-cac-be-yeu-thich-nhat-dip-giang-sinh-2.png</normaloff>../../../../../Downloads/5-mon-qua-do-choi-noel-y-nghia-cac-be-yeu-thich-nhat-dip-giang-sinh-2.png</iconset>
+                </property>
+                <property name="iconSize">
+                 <size>
+                  <width>120</width>
+                  <height>120</height>
+                 </size>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="pb_addin_5">
+                <property name="geometry">
+                 <rect>
+                  <x>590</x>
+                  <y>170</y>
+                  <width>93</width>
+                  <height>28</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;
+border-radius: 14px;</string>
+                </property>
+                <property name="text">
+                 <string>Add in Cart</string>
+                </property>
+               </widget>
+               <widget class="QPushButton" name="pb_buy3">
+                <property name="geometry">
+                 <rect>
+                  <x>590</x>
+                  <y>130</y>
+                  <width>93</width>
+                  <height>28</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">background-color:rgb(255, 255, 255);
+border: 2px solid yellow;
+border-radius: 14px;</string>
+                </property>
+                <property name="text">
+                 <string>Buy</string>
+                </property>
+               </widget>
+               <widget class="QLabel" name="lb_name3">
+                <property name="geometry">
+                 <rect>
+                  <x>490</x>
+                  <y>130</y>
+                  <width>91</width>
+                  <height>71</height>
+                 </rect>
+                </property>
+                <property name="styleSheet">
+                 <string notr="true">border: 0px;</string>
+                </property>
+                <property name="text">
+                 <string>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;Đồ chơi Lego &lt;/p&gt;&lt;p&gt;ngôi nhà giáng &lt;/p&gt;&lt;p&gt;sinh&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</string>
+                </property>
+               </widget>
+              </widget>
+             </item>
+            </layout>
+           </widget>
+          </widget>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>800</width>
+     <height>26</height>
+    </rect>
+   </property>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
